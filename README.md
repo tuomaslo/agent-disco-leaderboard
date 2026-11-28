@@ -3,7 +3,7 @@
 Agent Disco ranks MCP servers, AI apps and connectors by how visible they are across AI assistants.
 [Explore the interactive leaderboard](https://agentdisco.dev/best-mcp-servers).
 
-**Snapshot:** 2026-11-27 04:09 UTC
+**Snapshot:** 2026-11-28 04:10 UTC
 
 | Rank | Product | Discoverability /100 | Quality (beta) /100 |
 | ---: | --- | ---: | ---: |
@@ -13,7 +13,7 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 4 | Canva | 40.6 | 74.1 |
 | 5 | Figma | 38.7 | 88.8 (partly estimated) |
 | 6 | Firecrawl | 38.2 | 70.9 |
-| 7 | Slack | 38.0 | 78.0 (partly estimated) |
+| 7 | Slack | 37.8 | 78.0 (partly estimated) |
 | 8 | Shopify | 37.1 | 79.1 |
 | 9 | Vercel | 36.0 | 88.8 (partly estimated) |
 | 10 | Atlassian MCP | 35.7 | 88.8 (partly estimated) |
@@ -26,20 +26,20 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 17 | Airtable | 31.1 | 81.6 (partly estimated) |
 | 18 | vidIQ | 30.9 | 88.8 (partly estimated) |
 | 19 | GitHub | 30.8 | 88.8 (partly estimated) |
-| 20 | Lovable | 30.3 | 87.5 |
+| 20 | Lovable | 30.2 | 87.5 |
 | 21 | Wix | 29.8 | 88.8 (partly estimated) |
 | 22 | Trello | 29.8 | 78.0 (partly estimated) |
 | 23 | ClickUp | 29.7 | 78.0 (partly estimated) |
-| 24 | TinyFish | 29.4 | 70.9 (partly estimated) |
-| 25 | Consensus | 29.3 | 78.0 (partly estimated) |
-| 26 | Windsor.ai | 29.2 | 78.0 (partly estimated) |
+| 24 | TinyFish | 29.5 | 70.9 (partly estimated) |
+| 25 | Windsor.ai | 29.3 | 78.0 (partly estimated) |
+| 26 | Consensus | 29.3 | 78.0 (partly estimated) |
 | 27 | HubSpot | 28.4 | ≈78.0 (unranked median) |
 | 28 | Google Calendar | 28.1 | 72.0 |
 | 29 | Remote Desktop Commander | 28.0 | 74.3 (partly estimated) |
 | 30 | Interactive Brokers (IBKR) | 27.1 | ≈78.0 (unranked median) |
 | 31 | Booking.com | 27.0 | ≈78.0 (unranked median) |
 | 32 | Descript | 24.8 | 70.9 (partly estimated) |
-| 33 | Floot | 24.0 | 88.8 (partly estimated) |
+| 33 | Floot | 24.1 | 88.8 (partly estimated) |
 | 34 | Render | 24.0 | 78.0 (partly estimated) |
 | 35 | Linear | 23.4 | 87.5 |
 | 36 | Stripe | 23.2 | 81.6 (partly estimated) |
@@ -77,7 +77,7 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 68 | SciSpace | 17.6 | ≈78.0 (unranked median) |
 | 69 | PayPal | 17.6 | ≈78.0 (unranked median) |
 | 70 | Docusign | 17.4 | 70.9 (partly estimated) |
-| 71 | Netlify | 17.3 | 70.9 (partly estimated) |
+| 71 | Netlify | 17.4 | 70.9 (partly estimated) |
 | 72 | Tavily | 17.3 | 78.0 (partly estimated) |
 | 73 | Microsoft Learn | 17.3 | 91.3 |
 | 74 | PubMed | 17.2 | 74.5 |
@@ -88,11 +88,11 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 79 | Semrush | 16.6 | ≈78.0 (unranked median) |
 | 80 | NetSuite | 16.4 | ≈78.0 (unranked median) |
 | 81 | Postman | 16.3 | ≈78.0 (unranked median) |
-| 82 | WPVibe | 16.3 | 78.0 (partly estimated) |
-| 83 | Kiwi.com | 16.3 | 74.5 (partly estimated) |
-| 84 | Plaud | 16.3 | 70.9 (partly estimated) |
-| 85 | QuickStart | 16.2 | 70.9 (partly estimated) |
-| 86 | Intuit QuickBooks | 16.2 | ≈78.0 (unranked median) |
+| 82 | Kiwi.com | 16.3 | 74.5 (partly estimated) |
+| 83 | Plaud | 16.3 | 70.9 (partly estimated) |
+| 84 | QuickStart | 16.2 | 70.9 (partly estimated) |
+| 85 | Intuit QuickBooks | 16.2 | ≈78.0 (unranked median) |
+| 86 | WPVibe | 16.2 | 78.0 (partly estimated) |
 | 87 | Fireflies | 16.2 | 88.8 (partly estimated) |
 | 88 | Pipedrive | 16.0 | 70.9 (partly estimated) |
 | 89 | Parallel | 15.9 | 74.5 (partly estimated) |
@@ -103,10 +103,10 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 94 | Replit | 15.6 | 70.9 (partly estimated) |
 | 95 | Wispr Flow | 15.4 | 70.9 (partly estimated) |
 | 96 | Framer | 15.4 | 78.0 (partly estimated) |
-| 97 | Intuit QuickBooks Labs | 15.3 | ≈78.0 (unranked median) |
-| 98 | Malwarebytes | 15.3 | 77.0 |
-| 99 | CoinMarketCap | 15.2 | 88.8 (partly estimated) |
-| 100 | Browser | 15.1 | ≈78.0 (unranked median) |
+| 97 | Browser | 15.4 | ≈78.0 (unranked median) |
+| 98 | Intuit QuickBooks Labs | 15.3 | ≈78.0 (unranked median) |
+| 99 | Malwarebytes | 15.3 | 77.0 |
+| 100 | Data | 14.6 | ≈78.0 (unranked median) |
 
 ## How to read the rankings
 
