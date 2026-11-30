@@ -3,7 +3,7 @@
 Agent Disco ranks MCP servers, AI apps and connectors by how visible they are across AI assistants.
 [Explore the interactive leaderboard](https://agentdisco.dev/best-mcp-servers).
 
-**Snapshot:** 2026-11-29 04:05 UTC
+**Snapshot:** 2026-11-30 04:11 UTC
 
 | Rank | Product | Discoverability /100 | Quality (beta) /100 |
 | ---: | --- | ---: | ---: |
@@ -19,19 +19,19 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 10 | Atlassian MCP | 35.7 | 88.8 (partly estimated) |
 | 11 | Exa | 34.4 | 92.5 |
 | 12 | Gmail | 34.0 | 73.2 |
-| 13 | Adobe | 32.2 | ≈78.0 (unranked median) |
+| 13 | Adobe | 32.3 | ≈78.0 (unranked median) |
 | 14 | Todoist | 31.9 | 88.8 (partly estimated) |
 | 15 | Dropbox | 31.7 | ≈78.0 (unranked median) |
-| 16 | Metricool Social Media Management | 31.5 | 78.0 (partly estimated) |
+| 16 | Metricool Social Media Management | 31.6 | 78.0 (partly estimated) |
 | 17 | Airtable | 31.1 | 81.6 (partly estimated) |
-| 18 | vidIQ | 30.9 | 88.8 (partly estimated) |
+| 18 | vidIQ | 31.0 | 88.8 (partly estimated) |
 | 19 | GitHub | 30.8 | 88.8 (partly estimated) |
 | 20 | Lovable | 30.2 | 87.5 |
 | 21 | Wix | 29.8 | 88.8 (partly estimated) |
 | 22 | Trello | 29.8 | 78.0 (partly estimated) |
 | 23 | ClickUp | 29.7 | 78.0 (partly estimated) |
-| 24 | TinyFish | 29.5 | 70.9 (partly estimated) |
-| 25 | Windsor.ai | 29.5 | 78.0 (partly estimated) |
+| 24 | Windsor.ai | 29.5 | 78.0 (partly estimated) |
+| 25 | TinyFish | 29.5 | 70.9 (partly estimated) |
 | 26 | Consensus | 29.3 | 78.0 (partly estimated) |
 | 27 | HubSpot | 28.4 | ≈78.0 (unranked median) |
 | 28 | Google Calendar | 28.1 | 72.0 |
@@ -39,11 +39,11 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 30 | Interactive Brokers (IBKR) | 27.1 | ≈78.0 (unranked median) |
 | 31 | Booking.com | 27.0 | ≈78.0 (unranked median) |
 | 32 | Descript | 24.8 | 70.9 (partly estimated) |
-| 33 | Floot | 24.1 | 88.8 (partly estimated) |
-| 34 | Render | 24.1 | 78.0 (partly estimated) |
+| 33 | Render | 24.1 | 78.0 (partly estimated) |
+| 34 | Floot | 24.0 | 88.8 (partly estimated) |
 | 35 | Linear | 23.4 | 87.5 |
-| 36 | Stripe | 23.2 | 81.6 (partly estimated) |
-| 37 | Spotify | 23.2 | 70.9 (partly estimated) |
+| 36 | Spotify | 23.2 | 70.9 (partly estimated) |
+| 37 | Stripe | 23.2 | 81.6 (partly estimated) |
 | 38 | Outlook Email | 22.9 | ≈78.0 (unranked median) |
 | 39 | PostHog | 22.6 | 88.8 (partly estimated) |
 | 40 | Zoom for Claude | 22.4 | 88.8 (partly estimated) |
@@ -53,21 +53,21 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 44 | Apollo.io | 21.3 | 88.8 (partly estimated) |
 | 45 | Granola | 20.9 | 70.9 (partly estimated) |
 | 46 | Cloudflare Developer Platform | 20.9 | 81.6 (partly estimated) |
-| 47 | ZoomInfo | 20.8 | ≈78.0 (unranked median) |
+| 47 | ZoomInfo | 20.8 | 81.6 (partly estimated) |
 | 48 | Sentry | 20.8 | 88.8 (partly estimated) |
 | 49 | Salesforce - Beta | 20.5 | ≈78.0 (unranked median) |
 | 50 | Superhuman Mail | 20.5 | 70.9 (partly estimated) |
 | 51 | monday.com | 20.1 | 78.0 (partly estimated) |
-| 52 | Box | 19.8 | ≈78.0 (unranked median) |
+| 52 | Box | 19.9 | ≈78.0 (unranked median) |
 | 53 | Asana | 19.6 | 78.0 (partly estimated) |
 | 54 | Gusto | 19.5 | ≈78.0 (unranked median) |
 | 55 | Zapier | 19.5 | 88.8 (partly estimated) |
 | 56 | Miro | 19.3 | 81.6 (partly estimated) |
 | 57 | Higgsfield | 19.1 | 78.0 (partly estimated) |
-| 58 | Intercom | 18.9 | 70.9 (partly estimated) |
-| 59 | Outlook Calendar | 18.9 | ≈78.0 (unranked median) |
-| 60 | Gamma | 18.7 | ≈78.0 (unranked median) |
-| 61 | SharePoint | 18.7 | ≈78.0 (unranked median) |
+| 58 | Outlook Calendar | 18.9 | ≈78.0 (unranked median) |
+| 59 | Intercom | 18.8 | 70.9 (partly estimated) |
+| 60 | SharePoint | 18.7 | ≈78.0 (unranked median) |
+| 61 | Gamma | 18.7 | ≈78.0 (unranked median) |
 | 62 | Webflow | 18.5 | 81.6 (partly estimated) |
 | 63 | Snowflake | 18.3 | ≈78.0 (unranked median) |
 | 64 | Klaviyo | 18.1 | 63.8 (partly estimated) |
@@ -77,9 +77,9 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 68 | SciSpace | 17.6 | ≈78.0 (unranked median) |
 | 69 | PayPal | 17.6 | ≈78.0 (unranked median) |
 | 70 | Netlify | 17.4 | 70.9 (partly estimated) |
-| 71 | Docusign | 17.4 | 70.9 (partly estimated) |
-| 72 | Tavily | 17.3 | 78.0 (partly estimated) |
-| 73 | Microsoft Learn | 17.3 | 91.3 |
+| 71 | Docusign | 17.3 | 70.9 (partly estimated) |
+| 72 | Microsoft Learn | 17.3 | 91.3 |
+| 73 | Tavily | 17.3 | 78.0 (partly estimated) |
 | 74 | PubMed | 17.2 | 74.5 |
 | 75 | Lucid | 17.2 | ≈78.0 (unranked median) |
 | 76 | Zoho CRM | 17.1 | ≈78.0 (unranked median) |
@@ -101,9 +101,9 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 92 | Legal Data Hunter | 15.7 | 88.8 (partly estimated) |
 | 93 | Browser | 15.6 | ≈78.0 (unranked median) |
 | 94 | Replit | 15.6 | 70.9 (partly estimated) |
-| 95 | Wispr Flow | 15.4 | 70.9 (partly estimated) |
-| 96 | Framer | 15.4 | 78.0 (partly estimated) |
-| 97 | Sales | 15.4 | ≈78.0 (unranked median) |
+| 95 | Framer | 15.4 | 78.0 (partly estimated) |
+| 96 | Sales | 15.4 | ≈78.0 (unranked median) |
+| 97 | Wispr Flow | 15.3 | 70.9 (partly estimated) |
 | 98 | Intuit QuickBooks Labs | 15.3 | ≈78.0 (unranked median) |
 | 99 | Malwarebytes | 15.3 | 77.0 |
 | 100 | Data | 14.6 | ≈78.0 (unranked median) |
