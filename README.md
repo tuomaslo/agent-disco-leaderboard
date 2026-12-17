@@ -3,13 +3,13 @@
 Agent Disco ranks MCP servers, AI apps and connectors by how visible they are across AI assistants.
 [Explore the interactive leaderboard](https://agentdisco.dev/best-mcp-servers).
 
-**Snapshot:** 2026-12-16 08:26 UTC
+**Snapshot:** 2026-12-17 04:02 UTC
 
 | Rank | Product | Discoverability /100 | Quality (beta) /100 |
 | ---: | --- | ---: | ---: |
 | 1 | Google Drive | 81.8 | — |
 | 2 | Notion | 43.7 | — |
-| 3 | Canva | 42.0 | — |
+| 3 | Canva | 42.4 | — |
 | 4 | Supabase | 39.8 | — |
 | 5 | Slack | 38.5 | — |
 | 6 | Firecrawl | 37.7 | — |
@@ -20,27 +20,27 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 11 | Gmail | 34.0 | — |
 | 12 | Cloudflare | 33.4 | — |
 | 13 | GitHub | 32.9 | — |
-| 14 | Adobe | 32.6 | — |
+| 14 | Adobe | 32.7 | — |
 | 15 | Asana | 32.5 | — |
 | 16 | Metricool Social Media Management | 32.1 | — |
 | 17 | Todoist | 32.0 | — |
-| 18 | vidIQ | 31.8 | — |
-| 19 | Exa | 31.5 | — |
-| 20 | Dropbox | 31.5 | — |
+| 18 | vidIQ | 32.0 | — |
+| 19 | Dropbox | 31.5 | — |
+| 20 | Exa | 31.5 | — |
 | 21 | Outlook Email | 31.0 | — |
 | 22 | Airtable | 30.7 | — |
-| 23 | Trello | 30.0 | — |
+| 23 | Trello | 30.1 | — |
 | 24 | Wix | 29.9 | — |
 | 25 | ClickUp | 29.7 | — |
 | 26 | Windsor.ai | 29.5 | — |
-| 27 | TinyFish | 29.5 | — |
-| 28 | Descript | 29.4 | — |
+| 27 | Descript | 29.3 | — |
+| 28 | TinyFish | 29.2 | — |
 | 29 | Consensus | 29.1 | — |
 | 30 | Render | 28.3 | — |
 | 31 | Google Calendar | 28.1 | — |
 | 32 | Booking.com | 27.2 | — |
 | 33 | Interactive Brokers (IBKR) | 26.8 | — |
-| 34 | WordPress | 25.3 | — |
+| 34 | WordPress | 25.4 | — |
 | 35 | Figma | 25.2 | — |
 | 36 | Hevy | 24.1 | — |
 | 37 | Railway | 24.1 | — |
@@ -51,23 +51,23 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 42 | Klaviyo | 22.1 | — |
 | 43 | Context7 | 21.3 | — |
 | 44 | Apollo.io | 21.2 | — |
-| 45 | Docusign | 21.1 | — |
+| 45 | Docusign | 21.2 | — |
 | 46 | Granola | 20.8 | — |
 | 47 | ZoomInfo | 20.7 | — |
 | 48 | Microsoft 365 | 20.7 | — |
 | 49 | Sentry | 20.6 | — |
-| 50 | Salesforce - Beta | 20.3 | — |
-| 51 | monday.com | 20.1 | — |
-| 52 | Pipedrive | 20.1 | — |
-| 53 | Browser | 20.1 | — |
-| 54 | Box | 19.9 | — |
-| 55 | PayPal | 19.6 | — |
-| 56 | Gusto | 19.5 | — |
-| 57 | Zapier | 19.4 | — |
-| 58 | Miro | 19.2 | — |
-| 59 | SharePoint | 19.1 | — |
-| 60 | Zoho CRM | 19.1 | — |
-| 61 | Outlook Calendar | 19.0 | — |
+| 50 | monday.com | 20.1 | — |
+| 51 | Pipedrive | 20.1 | — |
+| 52 | Browser | 20.1 | — |
+| 53 | Box | 19.9 | — |
+| 54 | PayPal | 19.6 | — |
+| 55 | Gusto | 19.5 | — |
+| 56 | Zapier | 19.4 | — |
+| 57 | Miro | 19.2 | — |
+| 58 | SharePoint | 19.2 | — |
+| 59 | Zoho CRM | 19.1 | — |
+| 60 | Outlook Calendar | 19.0 | — |
+| 61 | Salesforce - Beta | 18.8 | — |
 | 62 | Health | 18.8 | — |
 | 63 | Intercom | 18.8 | — |
 | 64 | Spotify | 18.7 | — |
@@ -76,18 +76,18 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 67 | Snowflake | 18.2 | — |
 | 68 | Tripadvisor | 18.1 | — |
 | 69 | Scite | 18.0 | — |
-| 70 | SciSpace | 17.8 | — |
+| 70 | SciSpace | 17.9 | — |
 | 71 | PubMed | 17.7 | — |
 | 72 | Indeed | 17.6 | — |
 | 73 | Netlify | 17.4 | — |
-| 74 | Tavily | 17.3 | — |
-| 75 | Microsoft Learn | 17.2 | — |
-| 76 | Lucid | 17.0 | — |
+| 74 | Microsoft Learn | 17.3 | — |
+| 75 | Tavily | 17.3 | — |
+| 76 | Lucid | 17.1 | — |
 | 77 | Apify | 17.0 | — |
 | 78 | Remote Desktop Commander | 16.9 | — |
 | 79 | BoldTrail | 16.8 | — |
 | 80 | Lovable | 16.6 | — |
-| 81 | Google Cloud BigQuery | 16.5 | — |
+| 81 | Google Cloud BigQuery | 16.6 | — |
 | 82 | Semrush | 16.5 | — |
 | 83 | NetSuite | 16.4 | — |
 | 84 | Postman | 16.3 | — |
@@ -105,7 +105,7 @@ Agent Disco ranks MCP servers, AI apps and connectors by how visible they are ac
 | 96 | Malwarebytes | 15.3 | — |
 | 97 | Wispr Flow | 15.2 | — |
 | 98 | Intuit Accountant Suite | 15.2 | — |
-| 99 | bioRxiv | 15.1 | — |
+| 99 | bioRxiv | 15.2 | — |
 | 100 | BoldTrail BackOffice | 14.8 | — |
 
 ## How to read the rankings
